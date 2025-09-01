@@ -1,0 +1,6 @@
+@VaccinesAPI_HostAddress = http://localhost:5139
+
+GET {{VaccinesAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
